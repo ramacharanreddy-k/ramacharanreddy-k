@@ -40,6 +40,15 @@ O(1) latest-checkpoint access and transactional batches for consistency —
 Karpathy's LLM Wiki pattern — an incrementally compiled knowledge base rather than
 query-time re-derivation, exposed to host AI tools over MCP.
 
+**Feature selection.** [feature-selection-playbook](https://github.com/LangModule/feature-selection-playbook)
+is a leakage-safe feature-selection screening tool driven by Claude Code: it runs an
+eight-stage pipeline over a dataframe and returns a documented notebook with a verdict
+and a reason for every column. The cross-validation split is frozen before any per-feature
+target statistic runs, a shadow-permutation floor sets each feature's bar by permuting the
+column itself, and a corroborated leak register flags label proxies without flooding on
+well-separated data — a screening tool that produces a reasoned shortlist, leaving the
+final call to a human.
+
 ---
 
 ## Interests
